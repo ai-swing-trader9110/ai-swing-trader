@@ -1,59 +1,57 @@
 {
-  "updated_at": "2026-12-04 00:06:56",
-  "data_date": "2026-12-03",
-  "market": "NEUTRAL",
+  "updated_at": "2026-12-07 06:45:35",
+  "data_date": "2026-12-04",
+  "market": "WARNING",
   "market_data": {
     "SPY": {
-      "price": 739.18,
-      "change_percent": 0.04,
-      "latest_data_date": "2026-12-03"
+      "price": 728.08,
+      "change_percent": -1.5,
+      "latest_data_date": "2026-12-04"
     },
     "QQQ": {
-      "price": 672.16,
-      "change_percent": 0.89,
-      "latest_data_date": "2026-12-03"
+      "price": 654.41,
+      "change_percent": -2.64,
+      "latest_data_date": "2026-12-04"
     },
     "^VIX": {
-      "price": 18.46,
-      "change_percent": 0.44,
-      "latest_data_date": "2026-12-03"
+      "price": 21.67,
+      "change_percent": 17.39,
+      "latest_data_date": "2026-12-04"
     }
   },
   "stocks": [
     {
       "symbol": "NVDA",
-      "price": 150.57,
-      "change_percent": -0.76,
-      "change_5d": 1.01,
-      "ma20": 158.99,
-      "ma50": 196.12,
-      "rsi": 43.0,
-      "score": 15,
+      "price": 138.81,
+      "change_percent": -7.81,
+      "change_5d": -7.61,
+      "ma20": 156.86,
+      "ma50": 194.41,
+      "rsi": 39.9,
+      "score": 0,
       "rating": "HOLD",
-      "reasons": [
-        "直近5日間で上昇"
-      ]
+      "reasons": []
     },
     {
       "symbol": "MSFT",
-      "price": 467.11,
-      "change_percent": -1.98,
-      "change_5d": -4.66,
-      "ma20": 504.79,
-      "ma50": 516.89,
-      "rsi": 20.2,
+      "price": 450.0,
+      "change_percent": -3.66,
+      "change_5d": -8.69,
+      "ma20": 500.55,
+      "ma50": 515.95,
+      "rsi": 16.3,
       "score": 0,
       "rating": "HOLD",
       "reasons": []
     },
     {
       "symbol": "AMZN",
-      "price": 258.78,
-      "change_percent": -1.41,
-      "change_5d": 5.87,
-      "ma20": 259.69,
-      "ma50": 255.7,
-      "rsi": 44.7,
+      "price": 254.52,
+      "change_percent": -1.65,
+      "change_5d": 0.16,
+      "ma20": 259.41,
+      "ma50": 255.8,
+      "rsi": 42.9,
       "score": 35,
       "rating": "HOLD",
       "reasons": [
@@ -63,12 +61,12 @@
     },
     {
       "symbol": "AAPL",
-      "price": 346.85,
-      "change_percent": -1.17,
-      "change_5d": -2.46,
-      "ma20": 351.02,
-      "ma50": 344.32,
-      "rsi": 40.8,
+      "price": 345.87,
+      "change_percent": -0.28,
+      "change_5d": -3.53,
+      "ma20": 351.12,
+      "ma50": 344.52,
+      "rsi": 38.0,
       "score": 20,
       "rating": "HOLD",
       "reasons": [
@@ -77,95 +75,58 @@
     },
     {
       "symbol": "GOOGL",
-      "price": 291.71,
-      "change_percent": 0.03,
-      "change_5d": 6.81,
-      "ma20": 285.14,
-      "ma50": 312.49,
-      "rsi": 46.5,
-      "score": 45,
+      "price": 285.39,
+      "change_percent": -2.17,
+      "change_5d": 3.79,
+      "ma20": 285.28,
+      "ma50": 311.35,
+      "rsi": 44.9,
+      "score": 35,
       "rating": "HOLD",
       "reasons": [
         "株価が20日移動平均線より上",
-        "直近5日間で上昇",
-        "直近取引日で上昇"
+        "直近5日間で上昇"
       ]
     },
     {
       "symbol": "META",
-      "price": 627.51,
-      "change_percent": -2.91,
-      "change_5d": 2.89,
-      "ma20": 619.61,
-      "ma50": 664.7,
-      "rsi": 50.9,
-      "score": 55,
-      "rating": "WATCH",
+      "price": 625.7,
+      "change_percent": -0.29,
+      "change_5d": -0.52,
+      "ma20": 620.65,
+      "ma50": 661.66,
+      "rsi": 46.1,
+      "score": 20,
+      "rating": "HOLD",
       "reasons": [
-        "株価が20日移動平均線より上",
-        "直近5日間で上昇",
-        "RSIが適正な上昇ゾーン"
+        "株価が20日移動平均線より上"
       ]
     },
     {
       "symbol": "TSLA",
-      "price": 424.76,
-      "change_percent": 0.04,
-      "change_5d": 11.74,
-      "ma20": 386.99,
-      "ma50": 381.62,
-      "rsi": 59.2,
-      "score": 85,
+      "price": 410.65,
+      "change_percent": -3.32,
+      "change_5d": 2.66,
+      "ma20": 390.34,
+      "ma50": 382.28,
+      "rsi": 56.5,
+      "score": 75,
       "rating": "BUY候補",
       "reasons": [
         "株価が20日移動平均線より上",
         "中期トレンドが上向き",
         "直近5日間で上昇",
-        "RSIが適正な上昇ゾーン",
-        "直近取引日で上昇"
+        "RSIが適正な上昇ゾーン"
       ]
     },
     {
       "symbol": "AVGO",
-      "price": 344.08,
-      "change_percent": 1.09,
-      "change_5d": 14.37,
-      "ma20": 327.59,
-      "ma50": 338.07,
-      "rsi": 44.0,
-      "score": 45,
-      "rating": "HOLD",
-      "reasons": [
-        "株価が20日移動平均線より上",
-        "直近5日間で上昇",
-        "直近取引日で上昇"
-      ]
-    },
-    {
-      "symbol": "AMD",
-      "price": 490.43,
-      "change_percent": 7.14,
-      "change_5d": 20.79,
-      "ma20": 476.89,
-      "ma50": 534.46,
-      "rsi": 37.7,
-      "score": 60,
-      "rating": "WATCH",
-      "reasons": [
-        "株価が20日移動平均線より上",
-        "直近5日間で上昇",
-        "直近取引日で上昇",
-        "強い上昇モメンタム"
-      ]
-    },
-    {
-      "symbol": "NFLX",
-      "price": 59.78,
-      "change_percent": -0.7,
-      "change_5d": 0.62,
-      "ma20": 61.04,
-      "ma50": 65.03,
-      "rsi": 38.7,
+      "price": 317.18,
+      "change_percent": -7.82,
+      "change_5d": 1.55,
+      "ma20": 328.87,
+      "ma50": 337.4,
+      "rsi": 41.7,
       "score": 15,
       "rating": "HOLD",
       "reasons": [
@@ -173,13 +134,39 @@
       ]
     },
     {
+      "symbol": "AMD",
+      "price": 451.14,
+      "change_percent": -8.01,
+      "change_5d": 6.27,
+      "ma20": 479.23,
+      "ma50": 530.9,
+      "rsi": 39.0,
+      "score": 15,
+      "rating": "HOLD",
+      "reasons": [
+        "直近5日間で上昇"
+      ]
+    },
+    {
+      "symbol": "NFLX",
+      "price": 57.98,
+      "change_percent": -3.01,
+      "change_5d": -4.84,
+      "ma20": 60.67,
+      "ma50": 64.76,
+      "rsi": 35.3,
+      "score": 0,
+      "rating": "HOLD",
+      "reasons": []
+    },
+    {
       "symbol": "PLTR",
-      "price": 181.77,
-      "change_percent": -1.13,
-      "change_5d": 11.11,
-      "ma20": 165.35,
-      "ma50": 182.0,
-      "rsi": 56.5,
+      "price": 177.92,
+      "change_percent": -2.12,
+      "change_5d": 3.34,
+      "ma20": 166.5,
+      "ma50": 181.7,
+      "rsi": 56.3,
       "score": 55,
       "rating": "WATCH",
       "reasons": [
@@ -190,12 +177,28 @@
     },
     {
       "symbol": "CRWD",
-      "price": 271.62,
-      "change_percent": 13.53,
-      "change_5d": 29.78,
-      "ma20": 227.61,
-      "ma50": 244.26,
-      "rsi": 65.0,
+      "price": 267.31,
+      "change_percent": -1.59,
+      "change_5d": 23.07,
+      "ma20": 230.11,
+      "ma50": 244.42,
+      "rsi": 64.5,
+      "score": 55,
+      "rating": "WATCH",
+      "reasons": [
+        "株価が20日移動平均線より上",
+        "直近5日間で上昇",
+        "RSIが適正な上昇ゾーン"
+      ]
+    },
+    {
+      "symbol": "SNOW",
+      "price": 293.19,
+      "change_percent": 3.38,
+      "change_5d": 6.12,
+      "ma20": 283.15,
+      "ma50": 309.74,
+      "rsi": 50.9,
       "score": 80,
       "rating": "BUY候補",
       "reasons": [
@@ -207,52 +210,33 @@
       ]
     },
     {
-      "symbol": "SNOW",
-      "price": 283.61,
-      "change_percent": -5.07,
-      "change_5d": 5.94,
-      "ma20": 281.97,
-      "ma50": 310.55,
-      "rsi": 44.0,
-      "score": 35,
+      "symbol": "SNDK",
+      "price": 102.46,
+      "change_percent": 1.33,
+      "change_5d": 20.03,
+      "ma20": 97.31,
+      "ma50": 146.14,
+      "rsi": 45.5,
+      "score": 45,
       "rating": "HOLD",
       "reasons": [
         "株価が20日移動平均線より上",
-        "直近5日間で上昇"
-      ]
-    },
-    {
-      "symbol": "SNDK",
-      "price": 101.12,
-      "change_percent": 12.27,
-      "change_5d": 37.37,
-      "ma20": 97.22,
-      "ma50": 148.48,
-      "rsi": 41.6,
-      "score": 60,
-      "rating": "WATCH",
-      "reasons": [
-        "株価が20日移動平均線より上",
         "直近5日間で上昇",
-        "直近取引日で上昇",
-        "強い上昇モメンタム"
+        "直近取引日で上昇"
       ]
     },
     {
       "symbol": "NBIS",
-      "price": 114.85,
-      "change_percent": 12.25,
-      "change_5d": 35.13,
-      "ma20": 109.93,
-      "ma50": 161.49,
-      "rsi": 43.8,
-      "score": 60,
-      "rating": "WATCH",
+      "price": 101.65,
+      "change_percent": -11.49,
+      "change_5d": 13.63,
+      "ma20": 108.99,
+      "ma50": 158.66,
+      "rsi": 43.6,
+      "score": 15,
+      "rating": "HOLD",
       "reasons": [
-        "株価が20日移動平均線より上",
-        "直近5日間で上昇",
-        "直近取引日で上昇",
-        "強い上昇モメンタム"
+        "直近5日間で上昇"
       ]
     }
   ]
