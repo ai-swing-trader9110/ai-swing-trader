@@ -1,22 +1,12 @@
 {
-  "updated_at": "2026-12-22 05:51:01",
-  "data_date": "2026-12-21",
+  "updated_at": "2026-12-23 05:06:11",
+  "data_date": "2026-12-22",
   "market": "BULLISH",
   "market_data": {
-    "SPY": {
-      "price": 731.48,
-      "change_percent": 0.56,
-      "latest_data_date": "2026-12-21"
-    },
-    "QQQ": {
-      "price": 677.99,
-      "change_percent": 0.19,
-      "latest_data_date": "2026-12-21"
-    },
     "^VIX": {
-      "price": 17.0,
-      "change_percent": -2.24,
-      "latest_data_date": "2026-12-21"
+      "price": 17.35,
+      "change_percent": 2.06,
+      "latest_data_date": "2026-12-22"
     }
   },
   "stocks": [
